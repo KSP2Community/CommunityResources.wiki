@@ -1,3 +1,3 @@
 Welcome to the CommunityResources wiki!
 
-Test edit
+Nothing to see here, move along...
